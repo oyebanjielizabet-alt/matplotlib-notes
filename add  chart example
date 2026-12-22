@@ -1,0 +1,13 @@
+import matplotlib.pyplotas plt
+
+regions = ["North" , "south" , "East ", West]
+revenue = [4200, 3100 ,3900, 35000]
+
+plt. figure(figsize=98,5))
+plt.bar(Regions ,revenue)
+plt.title("Region by by Region")
+plt.xlabel(region")
+plt.ylabel( "revenue")
+plt.tight-layout()
+plt.savefig("chart.png", dpi=150)
+plt.show()
